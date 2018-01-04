@@ -1,7 +1,7 @@
 # VirtualBox VM:
 * Name and Operating System:
-* * Linux
-* * Ubuntu (64-bit)
+* Linux
+* Ubuntu (64-bit)
 * 4096 MB of memory (RAM)
 * Create a virtual hard disk now
 * VDI (VirtualBox Disk Image)
