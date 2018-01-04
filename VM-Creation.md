@@ -8,10 +8,10 @@
 * Dynamically allocated
 * 100 GB
 * Starting up VM for first time:
-* * Select start up-disk: ubuntu-16.04.1-desktop-amd64.iso
-* * Install Ubuntu
-* * Download updates while installation
-* * Check "Erase disk and install Ubuntu"
-* * Check "Use LVM with the new Ubuntu installation"
+  * Select start up-disk: ubuntu-16.04.1-desktop-amd64.iso
+  * Install Ubuntu
+  * Download updates while installation
+  * Check "Erase disk and install Ubuntu"
+  * Check "Use LVM with the new Ubuntu installation"
 * * Shared folders:
-* * Devices -> Insert Guest Additions CD Image
+  * Devices -> Insert Guest Additions CD Image
